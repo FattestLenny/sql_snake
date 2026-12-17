@@ -14,3 +14,7 @@ dann im anderen: sqlplus -s sys/oracle@localhost:1521/FREEPDB1 as sysdba @start_
 
 Am Schluss kann man auch noch seine Punktezahl eingeben wenn man möchte.
 Die wird dann in einer kleinen Bestenliste angezeigt, die in einer eigenen Tabelle in FREEPDB gespeichert ist.
+
+War keine sehr sinnvolle Verwendung meiner Zeit, hat aber Spaß gemacht.
+Das soll nur ein Lösungsansatz sein wie man Echtzeitspiele in halb-reinem SQL schreiben kann.
+Sowas gibts wahrscheinlich aber eh schon zigfach auf GitHub.
