@@ -12,6 +12,9 @@ dann: sqlplus -s sys/oracle@localhost:1521/FREEPDB1 as sysdba @setup_input
 dann im anderen: sqlplus -s sys/oracle@localhost:1521/FREEPDB1 as sysdba @start_game
     -- Da zeichnet er dann.
 
+In meinem Fall war das Standardpasswort von Sys "oracle". 
+Das muss man dann ggf. ändern: sys/PASSWORT@localhost.... (Beim eigentlichen Aufrufen der Setup-Sachen und in start_game.sql und setup_input.sql)
+
 Am Schluss kann man auch noch seine Punktezahl eingeben wenn man möchte.
 Die wird dann in einer kleinen Bestenliste angezeigt, die in einer eigenen Tabelle in FREEPDB gespeichert ist.
 
